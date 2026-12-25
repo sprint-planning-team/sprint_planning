@@ -1,0 +1,13 @@
+id,title,description,priority,required_skills,estimated_hours,story_points,dependencies
+TASK-201,OAuth2 & SSO Authentication API,"Implement JWT token refresh, RBAC guards, and Google SSO login endpoints in Spring Boot.",High,Java;Spring Boot;REST API,14,5,
+TASK-202,Payment Webhook Idempotency,"Ensure Stripe webhook retries are idempotent with PostgreSQL advisory locks.",High,Java;PostgreSQL;Spring Boot,12,5,TASK-201
+TASK-203,Real-Time Sprint Analytics UI,"Build responsive velocity charts and filter controls in React + Tailwind.",High,React;TypeScript;Tailwind CSS,14,5,
+TASK-204,Zero-Downtime Kubernetes Rollout,"Configure readiness probes, HPA autoscaling, and blue-green CI/CD deployment.",High,Kubernetes;Docker;CI/CD,12,5,
+TASK-205,E2E Checkout Regression Suite,"Author Playwright tests covering SSO sign-in and webhook failure recovery.",High,Playwright;API Testing,12,5,TASK-201;TASK-202
+TASK-206,CSV & JSON Bulk Importer UI,"Add file upload with validation error reporting.",Medium,React;Tailwind CSS;JavaScript,10,3,
+TASK-207,Notification Preferences Service,"Create REST endpoints for email/Slack sprint reminder preferences.",Medium,Node.js;PostgreSQL;REST API,10,3,
+TASK-208,Load Test Sprint Generation API,"Benchmark /api/sprints/generate under 100 concurrent requests.",Medium,Performance Testing;API Testing,10,3,TASK-202
+TASK-209,AWS CloudWatch Observability Stack,"Add Terraform modules for structured log aggregation and alarms.",Medium,AWS;Terraform;Docker,10,3,TASK-204
+TASK-210,WCAG AA Accessibility Audit,"Audit keyboard navigation and ARIA labels across modals.",Low,Accessibility;React,8,2,TASK-203
+TASK-211,Onboarding Empty-State Illustrations,"Add guided onboarding cards for empty backlogs.",Low,React;Tailwind CSS,8,2,
+TASK-212,Legacy Export Endpoint Deprecation,"Add sunset headers and migration docs for v1 CSV export.",Low,Java;REST API;API Testing,10,3,

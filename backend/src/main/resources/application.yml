@@ -1,0 +1,49 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: sprintmind-backend
+  datasource:
+    url: jdbc:h2:file:./data/sprintmind;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  seed-enabled: true
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+  allocation:
+    skill-weight: ${ALLOC_SKILL_WEIGHT:0.40}
+    capacity-weight: ${ALLOC_CAPACITY_WEIGHT:0.30}
+    experience-weight: ${ALLOC_EXPERIENCE_WEIGHT:0.20}
+    balance-weight: ${ALLOC_BALANCE_WEIGHT:0.10}
+    allow-skill-mismatch: ${ALLOC_ALLOW_SKILL_MISMATCH:false}
+  ai:
+    # Supported: gemini | openai | heuristic
+    provider: ${AI_PROVIDER:gemini}
+    buffer-percentage: ${AI_BUFFER_PERCENTAGE:15}
+    gemini:
+      api-key: ${GEMINI_API_KEY:}
+      model: ${GEMINI_MODEL:gemini-2.5-flash}
+      base-url: https://generativelanguage.googleapis.com/v1beta
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      model: ${OPENAI_MODEL:gpt-4o-mini}
+      base-url: https://api.openai.com/v1
+
+logging:
+  level:
+    com.sprintmind: INFO

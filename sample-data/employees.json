@@ -1,0 +1,28 @@
+[
+  {
+    "id": "EMP-101",
+    "name": "Priya Sharma",
+    "role": "Backend Dev",
+    "experienceLevel": "Senior",
+    "maxCapacityHours": 32,
+    "skills": [
+      { "name": "Java", "level": "Expert" },
+      { "name": "Spring Boot", "level": "Expert" },
+      { "name": "PostgreSQL", "level": "Expert" },
+      { "name": "REST API", "level": "Expert" }
+    ]
+  },
+  {
+    "id": "EMP-107",
+    "name": "Sofia Alvarez",
+    "role": "Data Engineer",
+    "experienceLevel": "Senior",
+    "maxCapacityHours": 30,
+    "skills": [
+      { "name": "Python", "level": "Expert" },
+      { "name": "PostgreSQL", "level": "Expert" },
+      { "name": "ETL", "level": "Expert" },
+      { "name": "AWS", "level": "Intermediate" }
+    ]
+  }
+]

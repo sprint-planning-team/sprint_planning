@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TASK-301",
+    "title": "Audit Log Retention Job",
+    "description": "Scheduled job to archive audit records older than 90 days to cold storage.",
+    "priority": "Medium",
+    "requiredSkills": ["Java", "PostgreSQL", "AWS"],
+    "estimatedHours": 8,
+    "storyPoints": 3,
+    "dependencies": ["TASK-201"]
+  },
+  {
+    "id": "TASK-302",
+    "title": "Keyboard Shortcuts Palette",
+    "description": "Add Cmd/Ctrl+K quick navigation palette for switching tabs and generating sprints.",
+    "priority": "Low",
+    "requiredSkills": ["React", "TypeScript", "Accessibility"],
+    "estimatedHours": 6,
+    "storyPoints": 2,
+    "dependencies": []
+  }
+]

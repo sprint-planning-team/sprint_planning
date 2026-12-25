@@ -1,0 +1,7 @@
+id,name,role,experience_level,max_capacity_hours,skills
+EMP-101,Priya Sharma,Backend Dev,Senior,32,Java:Expert;Spring Boot:Expert;PostgreSQL:Expert;REST API:Expert
+EMP-102,Marcus Vance,Frontend Dev,Senior,30,React:Expert;TypeScript:Expert;Tailwind CSS:Expert;Accessibility:Intermediate
+EMP-103,Elena Rostova,Full-Stack Dev,Mid,28,Java:Intermediate;React:Intermediate;Node.js:Expert;PostgreSQL:Intermediate
+EMP-104,David Chen,DevOps Engineer,Senior,26,Docker:Expert;Kubernetes:Expert;CI/CD:Expert;AWS:Expert;Terraform:Intermediate
+EMP-105,Aisha Patel,QA Engineer,Mid,30,Playwright:Expert;API Testing:Expert;Cypress:Intermediate;Performance Testing:Intermediate
+EMP-106,Lucas Meyer,Frontend Dev,Junior,28,React:Intermediate;Tailwind CSS:Intermediate;JavaScript:Intermediate;Unit Testing:Beginner
