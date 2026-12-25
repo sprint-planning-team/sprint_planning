@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SprintMind AI — Sprint Planning & Intelligent Resource Allocation System
 
 A full-stack **AI-Powered Sprint Planning & Intelligent Resource Allocation** web application built with **React 18 (Vite) + Tailwind CSS + Recharts + Lucide Icons** on the frontend and **Java 21 + Spring Boot 3 + Spring Data JPA (H2 / PostgreSQL)** on the backend, with strict **Structured JSON Outputs** via **Google Gemini** or **OpenAI** (plus deterministic, transparent fallback engines so every workflow works out of the box without an API key).
@@ -105,3 +106,6 @@ Open `http://localhost:5173`.
 - `TaskEstimationServiceTest` — complexity classification, Fibonacci snapping, manual override lock.
 - `SprintDelayPredictionServiceTest` — high-risk blocked/overloaded sprint & completed low-risk sprint.
 - `SprintMindApiIntegrationTest` — `@SpringBootTest` + `MockMvc` end-to-end test covering upload, analyze, review/approve, generate-from-abstract, task estimation, delay prediction, analytics endpoints, and unsupported file rejection.
+=======
+# Sprint_planning
+>>>>>>> 1d2eb5896384c04e90fac3e479b8b381677cefa7
